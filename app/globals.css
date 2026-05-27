@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mulesoft: #00034B;
+  --color-mulesoft-light: #0D9DDA;
+  --color-mulesoft-light-hover: #0B8AC4;
+
+  --color-background: #ffffff;
+  --color-foreground: #09090b;
+  --color-card: #ffffff;
+  --color-card-foreground: #09090b;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #09090b;
+  --color-primary: #0D9DDA;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #00034B;
+  --color-secondary-foreground: #ffffff;
+  --color-muted: #f4f4f5;
+  --color-muted-foreground: #71717a;
+  --color-accent: #e6f7ff;
+  --color-accent-foreground: #00034B;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #fef2f2;
+  --color-border: #e4e4e7;
+  --color-input: #e4e4e7;
+  --color-ring: #0D9DDA;
+
+  --radius: 0.5rem;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  margin: 0;
+}
